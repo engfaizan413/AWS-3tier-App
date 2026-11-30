@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Notes - 3 Tier App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>📝 Notes</h1>
+    <p class="sub">Nginx → Node.js → RDS MySQL on AWS</p>
+    <div class="row">
+      <input id="noteInput" type="text" placeholder="Write a note..." maxlength="255" />
+      <button id="addBtn">Add</button>
+    </div>
+    <p id="status"></p>
+    <ul id="notesList"></ul>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

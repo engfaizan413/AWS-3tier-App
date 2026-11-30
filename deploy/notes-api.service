@@ -1,0 +1,14 @@
+[Unit]
+Description=Notes API (Node.js)
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/opt/notes-api
+EnvironmentFile=/opt/notes-api/.env
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
