@@ -139,27 +139,35 @@ The project incorporates the following mechanisms:
 
 ### VPC and Networking
 
-Add screenshots showing your VPC, subnets, route tables, Internet Gateway and NAT Gateway.
+![Screenshot of VPC](/Screenshots/01-vpc-overview.png)
+![Screenshot of subnets](/Screenshots/02-subnets.png)
+![Screenshot of route table](/Screenshots/03-route-tables.png)
+![Screenshot of internet gateway](/Screenshots/04-internet-gateway.png)
+![Screenshot of nat gateway](/Screenshots/05-nat-gateway.png)
 
 ### EC2 Instances
 
-Add screenshots showing frontend and backend EC2 instances deployed across both Availability Zones.
+![Screenshot of Instances](/Screenshots/06-ec2-instances.png).
 
 ### Load Balancers and Target Groups
 
-Add screenshots showing the internet-facing and internal ALBs and their healthy targets.
+![Screenshot of ALB](/Screenshots/08-internet-alb.png)
+![Screenshot of ALB](/Screenshots/09-internal-alb.png)
+![Screenshot of Target Group](/Screenshots/10-target-groups.png)
 
 ### Auto Scaling Groups
 
-Add screenshots showing frontend and backend ASG configurations.
+![Screenshot of frontend asg](/Screenshots/11-frontend-asg.png)
+![Screenshot of backend Asg](/Screenshots/12-backend-asg.png)
 
 ### Database and Security
 
-Add screenshots showing the RDS MySQL instance and security group configurations.
+![Screenshot of db](/Screenshots/13-rds-database.png)
+![Screenshot of security groups](/Screenshots/14-security-groups.png)
 
 ### Application in Action
 
-Add screenshots showing the deployed Notes application and successful note creation.
+![Screenshot o working application](/Screenshots/15-application-working.png)
 
 ## Key Learning Outcomes
 
